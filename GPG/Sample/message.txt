@@ -1,0 +1,2 @@
+This is a benign message for testing the dfirws right-click menu (Kleopatra).
+Signed with the dfirws sample key. Do not trust this key for anything else.

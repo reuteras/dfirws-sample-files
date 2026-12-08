@@ -1,0 +1,3 @@
+# Signed and encrypted samples must keep their exact bytes.
+GPG/Sample/message.txt* -text
+GPG/Sample/*.asc -text
