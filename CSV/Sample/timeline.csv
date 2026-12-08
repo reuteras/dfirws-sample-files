@@ -1,0 +1,4 @@
+Timestamp,RuleTitle,Level,Computer,Channel,EventID,Details
+2024-01-01 10:00:00.000 +00:00,Logon (Network),info,WORKSTATION01,Sec,4624,Type: 3 User: testuser
+2024-01-01 10:00:05.000 +00:00,Proc Exec,info,WORKSTATION01,Sysmon,1,Cmdline: whoami.exe
+2024-01-01 10:01:00.000 +00:00,Svc Installed,med,WORKSTATION01,Sys,7045,Svc: TestService Path: C:\Windows\Temp\test.exe
