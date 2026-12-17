@@ -1,0 +1,2 @@
+dfirws sample archive.
+This file is harmless and only exists to test the right-click menus.
