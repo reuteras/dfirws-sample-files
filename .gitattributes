@@ -1,3 +1,7 @@
 # Signed and encrypted samples must keep their exact bytes.
 GPG/Sample/message.txt* -text
 GPG/Sample/*.asc -text
+# PDF cross-reference offsets count bytes, so line endings must not change.
+PDF/Sample/sample.pdf -text
+# Same bytes as the file inside the archives next to it.
+ARCHIVE/Sample/sample.txt -text
