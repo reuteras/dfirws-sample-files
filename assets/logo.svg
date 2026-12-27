@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>dfirws-sample-files</title>
+  <rect width="512" height="512" fill="#3a3d5c"/>
+  <path d="M208 96 H304 V212 L408 388 A32 32 0 0 1 380 436 H132 A32 32 0 0 1 104 388 L208 212 Z" fill="#ffffff"/>
+  <rect x="180" y="72" width="152" height="40" rx="16" fill="#ffffff"/>
+  <path d="M196 296 H316 L372 392 A8 8 0 0 1 366 404 H146 A8 8 0 0 1 140 392 Z" fill="#3fa66b"/>
+  <circle cx="232" cy="356" r="18" fill="#ffffff"/>
+  <circle cx="292" cy="336" r="12" fill="#ffffff"/>
+</svg>
