@@ -5,3 +5,10 @@ GPG/Sample/*.asc -text
 PDF/Sample/sample.pdf -text
 # Same bytes as the file inside the archives next to it.
 ARCHIVE/Sample/sample.txt -text
+# Same bytes as the file packed in the CaRT file next to it.
+CART/Sample/sample.txt -text
+# Binary samples.
+*.cart binary
+*.encrypted binary
+*.obj binary
+*.lib binary
