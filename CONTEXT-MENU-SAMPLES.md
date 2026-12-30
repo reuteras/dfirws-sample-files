@@ -71,6 +71,14 @@ Menu entries marked with *(install)* appear after the tool is installed with
 | `.001` (and INDXRipper for `.dd`, `.img`, `.raw`) | INDXRipper | `samples\DISK\Benign-dfvfs\ntfs-partition.001` |
 | `.vmdk`, `.qcow2`, `.vdi`, `.vhd`, `.vhdx` | Sleuth Kit and Dissect (`.vmdk`), QEMU *(install: Qemu)* | `samples\DISK\Benign-dfvfs\ntfs-disk.*` |
 | `.e01` | Sleuth Kit, Dissect, bulk_extractor | `samples\DISK\Benign-dfvfs-E01\ntfs-ewf.E01` |
+| `.exe` made with Go | redress, GoReSym, go-size-analyzer | `C:\Tools\GoReSym\GoReSym.exe` (harmless) |
+| `.exe` packed with UPX | upx | `C:\Tools\exeinfope\exeinfope.exe` (harmless) |
+| `.wav` with a hidden message | HiddenWave | `C:\git\HiddenWave\Demo.wav` |
+| `.cart` | CaRT | `samples\CART\Sample\sample.txt.cart` |
+| `.encrypted`, `.locked`, `.enc` | White-Phoenix | `samples\ENCRYPTED\Sample\partly-encrypted.docx.encrypted` |
+| `.md`, `.markdown` | Marp | `samples\MARKDOWN\Sample\slides.md` |
+| `.ipynb` | JupyterLab | `samples\NOTEBOOK\Sample\sample.ipynb` |
+| `.obj`, `.lib` | dumpbin | `samples\OBJ\Sample\sample.*` |
 | any file | dfirws - Hash (including SHA256 to clipboard), dfirws - Investigate (including YARA) | any sample |
 | any file, folder | clamscan *(install: ClamAV)* | any sample or folder |
 | folder | dfirws - Folder (SHA256 and YARA recursive), dfirws - pwsh in selected folder | any folder |
